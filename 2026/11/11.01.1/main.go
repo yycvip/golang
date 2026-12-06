@@ -9,7 +9,7 @@ import "fmt"
 // }
 
 func main() {
-	score := 20
+	score := 110
 
 	if score >= 90 {
 		fmt.Println("A")
